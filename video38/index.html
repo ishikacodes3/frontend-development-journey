@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .container{
+            border: 2px solid red;
+            display: flex;
+            /* justify-content: center; */
+            align-items: center;
+            height: 80vh;
+            flex-wrap: wrap;
+            /* align-content: flex-end; */
+            align-content: flex-start;
+            flex-direction: row;
+            /* flex-direction: column; */
+            flex-flow: row wrap;
+            /* gap: 30px; */
+            /* row-gap: 40px;
+            column-gap: 10px; */
+
+        }
+        .item{
+            border: 2px solid black;
+            height: 92px;
+            width: 92px;
+            margin: 4px;
+            background-color: blueviolet;
+        }
+        .item1{
+            align-self: flex-end;
+            flex-grow: 2;
+            /* flex-shrink: 2; */
+        }
+        .order-1{
+            order: 1;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item item1">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item order-1">4</div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>
